@@ -1,4 +1,4 @@
-# Prédiction de la consommation énergétique et des émissions de CO₂ des bâtiments non résidentiels à Seattle
+# Seattle Energy — Prédiction énergétique des bâtiments non résidentiels
 
 ## Contexte
 
