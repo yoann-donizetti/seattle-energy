@@ -1,0 +1,13 @@
+[project]
+name = "anticipez-les-besoins-en-consommations-de-batiments"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas",
+    "numpy",
+    "matplotlib",
+    "seaborn",
+    "scikit-learn",
+    "notebook",
+]
